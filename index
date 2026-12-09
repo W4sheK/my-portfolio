@@ -6,15 +6,13 @@
     <title>washek's portfolio</title>
     <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
-    <h1 class ="text-violet-700 text-9x1">WasheK</h1>
+<body class="text-center bg-purple-200 p-10">
+    <h1 class ="text-violet-700 text-9x1 font-bold">Hey, the name's WasheK!</h1>
     <p>welcome to my portfolio! this is my first website, im just learning</p>
-    <p>
-    </p>
-    <p></p>
-    <h3>something more about me!</h3>
-<p>I'm an IT student, I'm 16 years old and English actually isn't my first language, Czech is. I've also got a girlfriend and i like cats :D"</p>
-<p></p>
-<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsaGUa5xMFVi_64KwXQVBrPH0p4ngn0OKgvWZ6osMO6A&s" alt="attack on titan logo" width="600" height="600">
+
+    <h2 class="mt-8">something more about me!</h2>
+<p class="hover:text-pink-800">I'm an IT student, I'm 16 years old and English actually isn't my first language, Czech is. I've also got a girlfriend and i like cats :D</p>
+<p class="mt-10 italic">aand an <span class="underline">anime</span> i recently watched and really like!</p>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsaGUa5xMFVi_64KwXQVBrPH0p4ngn0OKgvWZ6osMO6A&s" alt="attack on titan logo" class="w-64 rounded-lg shadow-lg mx-auto" >
 </body>
 </html>
